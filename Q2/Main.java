@@ -74,7 +74,7 @@ public class Main {
         System.out.println("\n=== EXPÉRIENCE 2 : Avec prédateur (7 ans) ===");
         afficherStats(popFinaleAvecPred7);
 
-        // EXPERIENCE 3 : Avec prédateur (15 ans)
+        // EXPERIENCE 3 : Avec prédateur (17 ans)
 
         dureeAvecPred = 17;
         int[] popFinaleAvecPred17 = new int[NB_RUNS];
